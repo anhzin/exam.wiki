@@ -1,4 +1,4 @@
-How to use db migration to manage the database.
+
 
 Please follow these steps below:
 1. Create two models: 
